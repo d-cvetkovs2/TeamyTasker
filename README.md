@@ -115,6 +115,6 @@ docs/documentation.md
 
 # Saite uz Github repozitoriju
 
-Github repo: https://github.com/Gosha2251/TeamyTasker
+Github repo: https://github.com/d-cvetkovs2/TeamyTasker
 
 ---
